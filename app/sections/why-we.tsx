@@ -28,7 +28,7 @@ export default function Numbers() {
       ref={sectionRef}
       id="about"
       className="relative py-28 px-6 bg-cover bg-center "
-      style={{ backgroundImage: "url('/numbers-bg.jpg')" }}
+      style={{ backgroundImage: "url('./numbers-bg.jpg')" }}
     // bg-[#313236]
     >
       {/* Затемнение */}

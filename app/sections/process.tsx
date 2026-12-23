@@ -70,7 +70,7 @@ export default function Process() {
       ref={sectionRef}
       id="process"
       className="relative py-28 px-6 bg-cover bg-center"
-      style={{ backgroundImage: "url('/numbers-bg.jpg')" }}
+      style={{ backgroundImage: "url('./numbers-bg.jpg')" }}
     >
       <div className="absolute inset-0 bg-black/60" />
 

@@ -27,16 +27,16 @@ export default function PortfolioEntry() {
     {
       id: "private",
       title: "ЧАСТНАЯ АРХИТЕКТУРА",
-      image: "/portfolio-private.PNG",
+      image: "./portfolio-private.PNG",
       alt: "Частный дом",
-      to: "/portfolio/private",
+      to: "./portfolio/private",
     },
     {
       id: "business",
       title: "АРХИТЕКТУРА ДЛЯ БИЗНЕСА",
-      image: "/portfolio-business.PNG",
+      image: "./portfolio-business.PNG",
       alt: "Коммерческий объект",
-      to: "/portfolio/business",
+      to: "./portfolio/business",
     },
   ];
 
@@ -45,7 +45,7 @@ export default function PortfolioEntry() {
       ref={sectionRef}
       id="portfolio"
       className="relative py-28 px-6 bg-cover bg-center"
-      style={{ backgroundImage: "url('/numbers-bg.jpg')" }}
+      style={{ backgroundImage: "url('./numbers-bg.jpg')" }}
     >
       {/* Затемнение */}
       <div className="absolute inset-0 bg-black/60" /> 
