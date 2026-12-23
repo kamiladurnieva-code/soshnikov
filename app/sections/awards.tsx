@@ -73,7 +73,7 @@ export default function Awards() {
       ref={sectionRef}
       id="awards"
       className="relative py-28 px-6 bg-cover bg-center"
-      style={{ backgroundImage: "url('/numbers-bg.jpg')" }}
+      style={{ backgroundImage: "url('./numbers-bg.jpg')" }}
     >
       <div className="absolute inset-0 bg-black/60" />
 
