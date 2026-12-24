@@ -66,7 +66,7 @@ export default function PortfolioEntry() {
             className="text-4xl md:text-6xl text-white leading-tight"
             style={{ fontFamily: "Belleza, Georgia, serif" }}
           >
-            выберите направление
+            Выберите направление
           </h2>
           <p className="text-white/70 text-lg mt-6 max-w-2xl mx-auto">
             Точность воплощения — в частной и коммерческой архитектуре
