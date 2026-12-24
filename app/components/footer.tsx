@@ -15,8 +15,8 @@ export default function Footer() {
               S&amp;A
             </Link>
             <p className="text-white/50 text-sm mt-4 leading-relaxed max-w-xs">
-              Архитектурное бюро «Сошников & Аристовы». Проектируем премиальные
-              дома и коммерческую недвижимость.
+              Архитектурное бюро «Сошников&amp;Аристовы». Премиальные частные
+              дома и коммерческая недвижимость с 1997 года.
             </p>
           </div>
 
@@ -35,7 +35,7 @@ export default function Footer() {
               <Link to="/about" className="hover:text-white transition">
                 О компании
               </Link>
-              <a href="/#contacts" className="hover:text-white transition">
+              <a href="./#contacts" className="hover:text-white transition">
                 Контакты
               </a>
             </nav>
@@ -74,7 +74,7 @@ export default function Footer() {
 
         {/* Нижняя строка */}
         <div className="border-t border-white/10 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-white/40 text-xs">
-          <p>© {new Date().getFullYear()} Сошников &amp; Аристовы</p>
+          <p>© {new Date().getFullYear()} Сошников&amp;Аристовы</p>
           <p>sa-architects.ru</p>
         </div>
       </div>

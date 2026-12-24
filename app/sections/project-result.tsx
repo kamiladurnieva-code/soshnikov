@@ -48,13 +48,13 @@ export default function ProjectResult() {
           }`}
         >
           <p className="text-orange-500 text-sm tracking-[0.3em] uppercase mb-4">
-            Точность воплощения
+            Пример точности воплощения
           </p>
           <h2
             className="text-4xl md:text-6xl text-white leading-tight"
             style={{ fontFamily: "Belleza, Georgia, serif" }}
           >
-            Все согласно проекту. Один в один
+            Проект → Реализация
           </h2>
           <p className="text-white/70 text-lg mt-6 max-w-3xl mx-auto leading-relaxed">
             Даже люди не отличают, где визуализация, а где фото. Мы показываем
@@ -73,7 +73,7 @@ export default function ProjectResult() {
           <div className="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4">
             <div className="overflow-hidden rounded-xl">
               <img
-                src="/project-render.PNG"
+                src="./project-render.PNG"
                 alt="Визуализация проекта"
                 className="w-full h-80 md:h-[420px] object-cover hover:scale-105 transition-transform duration-500"
               />
@@ -86,7 +86,7 @@ export default function ProjectResult() {
           <div className="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4">
             <div className="overflow-hidden rounded-xl">
               <img
-                src="/project-photo.PNG"
+                src="./project-photo.PNG"
                 alt="Реализация проекта"
                 className="w-full h-80 md:h-[420px] object-cover hover:scale-105 transition-transform duration-500"
               />

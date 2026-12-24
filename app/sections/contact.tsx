@@ -26,7 +26,6 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // здесь позже можно добавить отправку на бэкенд / Telegram / email
     setSent(true);
   };
 
@@ -142,9 +141,7 @@ export default function Contact() {
                   required
                   className="mt-1 accent-orange-500"
                 />
-                <span>
-                  Согласен(на) на обработку персональных данных
-                </span>
+                <span>Согласен(на) на обработку персональных данных</span>
               </label>
 
               {/* Кнопка */}
@@ -175,10 +172,10 @@ export default function Contact() {
                   Связь
                 </p>
                 <div className="space-y-4 text-white/80">
-                  <p>
+                  {/* <p>
                     <span className="text-white/50 text-sm block">Email</span>
                     [уточнить]
-                  </p>
+                  </p> */}
                   <p>
                     <span className="text-white/50 text-sm block">Telegram</span>
                     @sa_architects
@@ -191,7 +188,7 @@ export default function Contact() {
                   </p>
                   <p>
                     <span className="text-white/50 text-sm block">VK</span>
-                    [уточнить]
+                    @sa_architects
                   </p>
                 </div>
               </div>
@@ -201,14 +198,14 @@ export default function Contact() {
               <div className="space-y-4 text-white/80">
                 <p>
                   <span className="text-white/50 text-sm block">Офис</span>
-                  [адрес уточнить]
+                   г. Липецк, ул. Первомайская, д. 57
                 </p>
-                <p>
+                {/* <p>
                   <span className="text-white/50 text-sm block">
                     Представитель в Москве
                   </span>
                   [уточнить]
-                </p>
+                </p> */}
               </div>
             </div>
 

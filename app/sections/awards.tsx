@@ -35,12 +35,12 @@ export default function Awards() {
   ];
 
   const certificates = [
-    { src: "/cert-1.jpg", caption: "Банк «Липецккредит» — 1-е место" },
-    { src: "/cert-2.jpg", caption: "Горнолыжный курорт «Лак-Лук» — 1-е место" },
-    { src: "/cert-3.jpg", caption: "ФОК завода «ЛЕМАЗ» — 1-е место" },
-    { src: "/cert-4.jpg", caption: "«Золотая капитель» — золотой диплом" },
-    { src: "/cert-5.jpg", caption: "«Зодчество Черноземья» — дипломы" },
-    { src: "/cert-6.jpg", caption: "«ЗОДЧЕСТВО-2015» — награда «РЕПУТАЦИЯ»" },
+    { src: "./cert-1.jpg", caption: "Банк «Липецккредит» — 1-е место" },
+    { src: "./cert-2.jpg", caption: "Горнолыжный курорт «Лак-Лук» — 1-е место" },
+    { src: "./cert-3.jpg", caption: "ФОК завода «ЛЕМАЗ» — 1-е место" },
+    { src: "./cert-4.jpg", caption: "«Золотая капитель» — золотой диплом" },
+    { src: "./cert-5.jpg", caption: "«Зодчество Черноземья» — дипломы" },
+    { src: "./cert-6.jpg", caption: "«ЗОДЧЕСТВО-2015» — награда «РЕПУТАЦИЯ»" },
   ];
 
   const trackRef = useRef<HTMLDivElement | null>(null);
@@ -208,20 +208,18 @@ export default function Awards() {
         >
           <div className="w-10 h-px bg-orange-500 mb-4" />
           <p className="text-white/80 text-base md:text-lg leading-relaxed">
-            Работы мастерской многократно экспонировались на престижных выставках
-            в Москве, Санкт-Петербурге, Казани, Екатеринбурге, а также за
-            рубежом — в Париже, Лейпциге, Гонконге и Сиднее.
+            Работы мастерской многократно экспонировались на престижных выставках в Москве, Санкт-Петербурге, Казани, Екатеринбурге, а также за рубежом — в Париже, Лейпциге, Гонконге и Сиднее. Среди заказчиков — НЛМК, ВТБ, «Корзинка», «Ростелеком».
           </p>
         </div>
 
         {/* Сноска */}
-        <p
+        {/* <p
           className={`text-center text-white/40 text-xs mt-8 transition-all duration-700 delay-700 ${
             visible ? "opacity-100" : "opacity-0"
           }`}
         >
           *названия наград и дипломов согласовать перед публикацией
-        </p>
+        </p> */}
       </div>
     </section>
   );
